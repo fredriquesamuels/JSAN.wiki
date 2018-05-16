@@ -25,10 +25,10 @@ Value | An entry in either a **Array** or **Object** that is a **Primitive**.
 
 SYMBOLS | DESCRIPTION
 ------------ | -------------
-[] | Denotes a **Array** **Attribute**
-\[2\] | Denotes a **Array** **Attribute** with an **id** of 2
+[] | Denotes an **Array** **Attribute**
+\[2\] | Denotes an **Array** **Attribute** with an **id** of 2
 {} | Denotes an **Object** **Attribute**
-{1} | Denotes a **Object** **Attribute** with an **id** of 1
+{1} | Denotes an **Object** **Attribute** with an **id** of 1
 . | Denotes separation of an **Object** and a child **Attribute**
 
 

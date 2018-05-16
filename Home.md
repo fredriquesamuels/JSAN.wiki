@@ -268,7 +268,7 @@ however, *invites[]{1}* is also accepted.
 ```
 
 
-Note that I did not assign an **ID** to *invites$* as it is a named value.
+Note that I did not assign an **ID** to *invites[]* as it is a named value.
 When converting back to JSON there will be no ambiguity as to which list we are referring to,
 however, *invites[]{3}* is also accepted.
 

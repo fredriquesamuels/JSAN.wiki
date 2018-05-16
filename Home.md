@@ -51,8 +51,6 @@ CHARACTER | Escaped
 
 ## Parsing a JSAN Key
 
-![Alt text](parseName.png?raw=true "Title")
-
 ### NOTATIONS
 
 ---
